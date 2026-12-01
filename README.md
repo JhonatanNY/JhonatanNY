@@ -64,11 +64,12 @@ Actualmente continúo aprendiendo de forma autodidacta
 
 ---
 
-### 🔹 API REST con Java + Spring Boot
-- Desarrollo de endpoints REST  
-- Conexión a base de datos MySQL  
+### 🔹 Backend & Cloud (Java + Spring Boot + AWS)
 
-👉 (Por actualizar)
+* 🔐 **REST API CRUD con Spring Security, JWT y AWS** — [Ver Repositorio](https://github.com/JhonatanNY/Spring-boot.git)
+  - Arquitectura en capas con autenticación y autorización basada en roles (`ROLE_ADMIN`, `ROLE_USER`) mediante filtros JWT personalizados.
+  - Validaciones de negocio personalizadas contra base de datos (`@IsExistsDb`, `@ExistsByUsername`) y soporte para actualizaciones parciales (`PATCH`).
+  - Desplegado en la nube usando **AWS EC2 (Amazon Linux 2023)** conectado a **Amazon RDS (MySQL)**.
 
 ---
 
